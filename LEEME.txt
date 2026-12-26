@@ -1,0 +1,19 @@
+RED ABYSS: LEVIATHAN - EL ABISMO ALIEN
+Versión 1.0
+Atari XL/XE, 64 KB, joystick en el puerto 1
+2026 - Tony C. Ware
+
+red_abyss.atr   juego completo en disco de doble densidad (180 KB), arranca solo
+red_abyss.car   juego completo en cartucho AtariMax 8 Mbit (tipo 42)
+xex/            cada fase por separado, más el título y el final
+RED_ABYSS_Instrucciones.pdf          cómo se carga y cómo se juega
+RED_ABYSS_Atlas.pdf                  fases, jefes, enemigos, mapas, música y carátulas
+RED_ABYSS_Memoria_del_Proyecto.pdf   de dónde sale, cómo está hecho y cómo se ha probado
+capturas/       pantallas del emulador
+musica/         los temas de las fases y de los jefes en MP3
+fuentes/        código, dibujos y herramientas
+
+En el título: izquierda/derecha elige VETERANO o ABISAL y FIRE empieza.
+Abajo, abajo y FIRE: casco indestructible.
+En partida: dos toques cortos de FIRE, o la barra, lanzan el SONAR si está cargado.
+START es la pausa.
