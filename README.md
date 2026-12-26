@@ -1,3 +1,5 @@
+<p align="center"><img src="00_CARATULA_OFICIAL.png" width="480" alt="Red Abyss: Leviathan — Carátula oficial"></p>
+
 # RED ABYSS: LEVIATHAN — El Abismo Alien
 
 **Atari XL/XE · 64 KB · 2026 · Tony C. Ware**
